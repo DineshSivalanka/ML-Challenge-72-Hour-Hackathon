@@ -1,0 +1,181 @@
+{
+  "selected_threshold": 0.99,
+  "tp": 31,
+  "fp": 103,
+  "fn": 5,
+  "precision": 23.13,
+  "model_conditional_recall": 86.11,
+  "blocking_recall": 4.5,
+  "end_to_end_recall": 3.88,
+  "f05_score": 27.1,
+  "s2_metrics": {
+    "precision": 23.44,
+    "recall": 100.0,
+    "f05": 27.68
+  },
+  "s3_metrics": {
+    "precision": 22.86,
+    "recall": 76.19,
+    "f05": 26.58
+  },
+  "query_stats": {
+    "val_query_count": 800,
+    "queries_with_preds": 122,
+    "queries_zero_preds": 678,
+    "avg_preds_per_query": 0.1675
+  },
+  "top_15_feature_importances": {
+    "blocking_score": 556.0,
+    "address_token_jaccard": 350.0,
+    "name_char_3gram_jaccard": 315.0,
+    "blocking_rank": 253.0,
+    "address_token_containment": 237.0,
+    "address_char_4gram_jaccard": 213.0,
+    "name_char_4gram_jaccard": 209.0,
+    "address_char_3gram_jaccard": 159.0,
+    "cross_name_minus_addr_sim": 153.0,
+    "address_token_overlap_count": 145.0,
+    "address_length_cand": 137.0,
+    "name_seq_matcher_sim": 122.0,
+    "address_length_ratio": 122.0,
+    "name_length_ratio": 116.0,
+    "cross_name_addr_sim_ratio": 116.0
+  },
+  "threshold_sweep_sample": [
+    {
+      "threshold": 0.1,
+      "precision": 0.0983,
+      "recall": 0.9444,
+      "f05": 0.1197,
+      "tp": 34,
+      "fp": 312,
+      "fn": 2
+    },
+    {
+      "threshold": 0.3,
+      "precision": 0.1164,
+      "recall": 0.9444,
+      "f05": 0.1412,
+      "tp": 34,
+      "fp": 258,
+      "fn": 2
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.1289,
+      "recall": 0.9167,
+      "f05": 0.1557,
+      "tp": 33,
+      "fp": 223,
+      "fn": 3
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.146,
+      "recall": 0.9167,
+      "f05": 0.1755,
+      "tp": 33,
+      "fp": 193,
+      "fn": 3
+    },
+    {
+      "threshold": 0.9,
+      "precision": 0.1749,
+      "recall": 0.8889,
+      "f05": 0.2083,
+      "tp": 32,
+      "fp": 151,
+      "fn": 4
+    },
+    {
+      "threshold": 0.945,
+      "precision": 0.1871,
+      "recall": 0.8889,
+      "f05": 0.2222,
+      "tp": 32,
+      "fp": 139,
+      "fn": 4
+    },
+    {
+      "threshold": 0.95,
+      "precision": 0.1928,
+      "recall": 0.8889,
+      "f05": 0.2286,
+      "tp": 32,
+      "fp": 134,
+      "fn": 4
+    },
+    {
+      "threshold": 0.955,
+      "precision": 0.189,
+      "recall": 0.8611,
+      "f05": 0.224,
+      "tp": 31,
+      "fp": 133,
+      "fn": 5
+    },
+    {
+      "threshold": 0.96,
+      "precision": 0.195,
+      "recall": 0.8611,
+      "f05": 0.2307,
+      "tp": 31,
+      "fp": 128,
+      "fn": 5
+    },
+    {
+      "threshold": 0.965,
+      "precision": 0.1962,
+      "recall": 0.8611,
+      "f05": 0.232,
+      "tp": 31,
+      "fp": 127,
+      "fn": 5
+    },
+    {
+      "threshold": 0.97,
+      "precision": 0.2026,
+      "recall": 0.8611,
+      "f05": 0.2392,
+      "tp": 31,
+      "fp": 122,
+      "fn": 5
+    },
+    {
+      "threshold": 0.975,
+      "precision": 0.2067,
+      "recall": 0.8611,
+      "f05": 0.2437,
+      "tp": 31,
+      "fp": 119,
+      "fn": 5
+    },
+    {
+      "threshold": 0.98,
+      "precision": 0.2095,
+      "recall": 0.8611,
+      "f05": 0.2468,
+      "tp": 31,
+      "fp": 117,
+      "fn": 5
+    },
+    {
+      "threshold": 0.985,
+      "precision": 0.2263,
+      "recall": 0.8611,
+      "f05": 0.2654,
+      "tp": 31,
+      "fp": 106,
+      "fn": 5
+    },
+    {
+      "threshold": 0.99,
+      "precision": 0.2313,
+      "recall": 0.8611,
+      "f05": 0.271,
+      "tp": 31,
+      "fp": 103,
+      "fn": 5
+    }
+  ]
+}

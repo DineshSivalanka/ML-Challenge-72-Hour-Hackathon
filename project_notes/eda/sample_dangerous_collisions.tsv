@@ -1,0 +1,4 @@
+collision_type	country	s1_name	target_name	s1_addr	target_addr	name_edit_sim	addr_jaccard
+S1-S2 Collision	India	Maa Healthcare Private Limited	Maa Healthcare Prívate Limited	Sn. 51/1, 51/3, P-34, 2 Flr, Frontside, Bhagu Nagar Soc, Surat City, Surat, Gujarat	#113 DOOR NO.XI/575, KANAMPURAMHOUSE, O.M.ROAD VATTAKATTUPADY, PERUMBAVOOR P.O., Kerala	0.9667	0.037
+S1-S3 Collision	India	Southern Constructions Private Limited	SOUTHERN FOUNDATION PRIVATE LIMITED	Sbc 7, Thejaswini Building Technopark Campus, Thiruvananthapuram, Thiruvananthapuram, Trivandrum, Kerala	H.no 202- Door, No4aco-operative Colonykaramadai Road, Mettupalayam, Coimbatore, தமிழ்நாடு	0.7895	0.0
+S1-S3 Collision	India	Patna Foundation Private Limited	SOUTHERN FOUNDATION PRIVATE LIMITED	12 Kidwaipuri New Capital Patna Bihar, Patna, Bihar	H.no 202- Door, No4aco-operative Colonykaramadai Road, Mettupalayam, Coimbatore, தமிழ்நாடு	0.8	0.0

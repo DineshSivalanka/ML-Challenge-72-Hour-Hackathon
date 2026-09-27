@@ -1,0 +1,874 @@
+{
+  "profile_results": {
+    "train_source1": {
+      "row_count": 2206821,
+      "unique_entity_ids": 2206821,
+      "duplicate_entity_ids": 0,
+      "missing_counts": {},
+      "empty_counts": {},
+      "whitespace_counts": {},
+      "country_dist": {
+        "US": 1323633,
+        "India": 883188
+      },
+      "name_lengths": {
+        "mean": 24.03,
+        "total_count": 2206821,
+        "p_0": 3,
+        "p_25": 18,
+        "p_50": 24,
+        "p_75": 30,
+        "p_95": 37,
+        "p_99": 42,
+        "p_100": 105,
+        "min": 3,
+        "max": 105,
+        "median": 24
+      },
+      "address_lengths": {
+        "mean": 52.07,
+        "total_count": 2206821,
+        "p_0": 11,
+        "p_25": 33,
+        "p_50": 41,
+        "p_75": 70,
+        "p_95": 103,
+        "p_99": 124,
+        "p_100": 256,
+        "min": 11,
+        "max": 256,
+        "median": 41
+      }
+    },
+    "train_source2": {
+      "row_count": 5034616,
+      "unique_entity_ids": 5034616,
+      "duplicate_entity_ids": 0,
+      "missing_counts": {
+        "business_address": 168967
+      },
+      "empty_counts": {
+        "business_address": 168967
+      },
+      "whitespace_counts": {},
+      "country_dist": {
+        "India": 2017799,
+        "US": 3016817
+      },
+      "name_lengths": {
+        "mean": 25.1,
+        "total_count": 5034616,
+        "p_0": 2,
+        "p_25": 19,
+        "p_50": 25,
+        "p_75": 31,
+        "p_95": 40,
+        "p_99": 48,
+        "p_100": 104,
+        "min": 2,
+        "max": 104,
+        "median": 25
+      },
+      "address_lengths": {
+        "mean": 46.23,
+        "total_count": 5034616,
+        "p_0": 0,
+        "p_25": 30,
+        "p_50": 37,
+        "p_75": 61,
+        "p_95": 96,
+        "p_99": 118,
+        "p_100": 249,
+        "min": 0,
+        "max": 249,
+        "median": 37
+      }
+    },
+    "train_source3": {
+      "row_count": 5285603,
+      "unique_entity_ids": 5285603,
+      "duplicate_entity_ids": 0,
+      "missing_counts": {
+        "business_address": 175916
+      },
+      "empty_counts": {
+        "business_address": 175916
+      },
+      "whitespace_counts": {},
+      "country_dist": {
+        "US": 3170056,
+        "India": 2115547
+      },
+      "name_lengths": {
+        "mean": 25.2,
+        "total_count": 5285603,
+        "p_0": 2,
+        "p_25": 18,
+        "p_50": 25,
+        "p_75": 31,
+        "p_95": 42,
+        "p_99": 50,
+        "p_100": 123,
+        "min": 2,
+        "max": 123,
+        "median": 25
+      },
+      "address_lengths": {
+        "mean": 46.71,
+        "total_count": 5285603,
+        "p_0": 0,
+        "p_25": 35,
+        "p_50": 42,
+        "p_75": 54,
+        "p_95": 91,
+        "p_99": 115,
+        "p_100": 240,
+        "min": 0,
+        "max": 240,
+        "median": 42
+      }
+    },
+    "train_ground_truth": {
+      "row_count": 2206821,
+      "unique_entity_ids": 2206821,
+      "duplicate_entity_ids": 0,
+      "missing_counts": {
+        "matched_entity_ids": 123247
+      },
+      "empty_counts": {
+        "matched_entity_ids": 123247
+      },
+      "whitespace_counts": {},
+      "singletons": 123247,
+      "singleton_pct": 5.58,
+      "matched_s1_count": 2083574,
+      "matched_s1_pct": 94.42,
+      "match_distribution": {
+        "0": 123247,
+        "1": 119157,
+        "2": 375212,
+        "3": 530841,
+        "4": 484115,
+        "5": 321957,
+        "6": 164868,
+        "7+": 87424
+      },
+      "s2_link_count": 3693619,
+      "s3_link_count": 3944746,
+      "total_links": 7638365,
+      "avg_s2_per_matched_s1": 1.773,
+      "avg_s3_per_matched_s1": 1.893,
+      "only_s2_count": 143029,
+      "only_s3_count": 164498,
+      "both_s2_s3_count": 1776047
+    }
+  },
+  "true_features_summary": {
+    "country_match": {
+      "mean": 1.0,
+      "median": 1.0,
+      "p25": 1.0,
+      "p75": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "name_exact_lower": {
+      "mean": 0.112,
+      "median": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "name_exact_norm": {
+      "mean": 0.236,
+      "median": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "name_len_diff": {
+      "mean": 3.351,
+      "median": 2,
+      "p25": 0,
+      "p75": 4,
+      "min": 0,
+      "max": 35
+    },
+    "name_token_overlap": {
+      "mean": 2.528,
+      "median": 3,
+      "p25": 2,
+      "p75": 3,
+      "min": 0,
+      "max": 9
+    },
+    "name_token_jaccard": {
+      "mean": 0.6196,
+      "median": 0.6,
+      "p25": 0.5,
+      "p75": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "name_edit_sim": {
+      "mean": 0.7079,
+      "median": 0.7895,
+      "p25": 0.5517,
+      "p75": 0.9286,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "name_char_3gram_jaccard": {
+      "mean": 0.6141,
+      "median": 0.6667,
+      "p25": 0.45,
+      "p75": 0.8,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "addr_exact_lower": {
+      "mean": 0.073,
+      "median": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "addr_exact_norm": {
+      "mean": 0.113,
+      "median": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "addr_len_diff": {
+      "mean": 10.535,
+      "median": 5,
+      "p25": 2,
+      "p75": 11,
+      "min": 0,
+      "max": 156
+    },
+    "addr_token_overlap": {
+      "mean": 5.671,
+      "median": 5,
+      "p25": 4,
+      "p75": 7,
+      "min": 0,
+      "max": 23
+    },
+    "addr_token_jaccard": {
+      "mean": 0.5924,
+      "median": 0.6,
+      "p25": 0.4286,
+      "p75": 0.7857,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "addr_edit_sim": {
+      "mean": 0.6338,
+      "median": 0.7,
+      "p25": 0.4545,
+      "p75": 0.8511,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "addr_char_3gram_jaccard": {
+      "mean": 0.6467,
+      "median": 0.6829,
+      "p25": 0.5176,
+      "p75": 0.8333,
+      "min": 0.0,
+      "max": 1.0
+    }
+  },
+  "non_match_features_summary": {
+    "country_match": {
+      "mean": 1.0,
+      "median": 1.0,
+      "p25": 1.0,
+      "p75": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "name_exact_lower": {
+      "mean": 0.0,
+      "median": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "name_exact_norm": {
+      "mean": 0.0,
+      "median": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "name_len_diff": {
+      "mean": 6.8305,
+      "median": 6,
+      "p25": 3,
+      "p75": 10,
+      "min": 0,
+      "max": 42
+    },
+    "name_token_overlap": {
+      "mean": 1.0335,
+      "median": 1,
+      "p25": 1,
+      "p75": 1,
+      "min": 0,
+      "max": 3
+    },
+    "name_token_jaccard": {
+      "mean": 0.1618,
+      "median": 0.1429,
+      "p25": 0.125,
+      "p75": 0.2,
+      "min": 0.0,
+      "max": 0.6
+    },
+    "name_edit_sim": {
+      "mean": 0.3155,
+      "median": 0.2973,
+      "p25": 0.2121,
+      "p75": 0.4062,
+      "min": 0.0,
+      "max": 0.9667
+    },
+    "name_char_3gram_jaccard": {
+      "mean": 0.1239,
+      "median": 0.0909,
+      "p25": 0.0408,
+      "p75": 0.186,
+      "min": 0.0,
+      "max": 0.8065
+    },
+    "addr_exact_lower": {
+      "mean": 0.0,
+      "median": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "addr_exact_norm": {
+      "mean": 0.0,
+      "median": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "addr_len_diff": {
+      "mean": 19.336,
+      "median": 12,
+      "p25": 5,
+      "p75": 29,
+      "min": 0,
+      "max": 111
+    },
+    "addr_token_overlap": {
+      "mean": 0.266,
+      "median": 0,
+      "p25": 0,
+      "p75": 0,
+      "min": 0,
+      "max": 5
+    },
+    "addr_token_jaccard": {
+      "mean": 0.0151,
+      "median": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "min": 0.0,
+      "max": 0.2632
+    },
+    "addr_edit_sim": {
+      "mean": 0.2079,
+      "median": 0.2136,
+      "p25": 0.1765,
+      "p75": 0.2462,
+      "min": 0.0,
+      "max": 0.4839
+    },
+    "addr_char_3gram_jaccard": {
+      "mean": 0.0295,
+      "median": 0.0198,
+      "p25": 0.0076,
+      "p75": 0.04,
+      "min": 0.0,
+      "max": 0.2772
+    }
+  },
+  "country_analysis": {
+    "US": {
+      "count": 610,
+      "exact_country_pct": 100.0,
+      "exact_norm_name_pct": 28.36,
+      "exact_norm_addr_pct": 13.44,
+      "name_edit_sim_mean": 0.7727,
+      "name_jaccard_mean": 0.696,
+      "addr_edit_sim_mean": 0.6328,
+      "addr_jaccard_mean": 0.5546
+    },
+    "India": {
+      "count": 390,
+      "exact_country_pct": 100.0,
+      "exact_norm_name_pct": 16.15,
+      "exact_norm_addr_pct": 7.95,
+      "name_edit_sim_mean": 0.6064,
+      "name_jaccard_mean": 0.4999,
+      "addr_edit_sim_mean": 0.6355,
+      "addr_jaccard_mean": 0.6515
+    }
+  },
+  "normalization_experiment": {
+    "name_exact_before_pct": 11.2,
+    "name_exact_after_pct": 23.6,
+    "addr_exact_before_pct": 7.3,
+    "addr_exact_after_pct": 11.3,
+    "norm_success_examples": [
+      {
+        "field": "Name",
+        "s1_orig": "Midyne LLC",
+        "target_orig": "Midyne  LLC",
+        "normalized": "midyne llc"
+      },
+      {
+        "field": "Name",
+        "s1_orig": "Sterling Oil LLC",
+        "target_orig": "Sterling  Oil LLC",
+        "normalized": "sterling oil llc"
+      }
+    ]
+  },
+  "true_pairs_sample": [
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-270920721",
+      "target_id": "S2-204637968",
+      "s1_name": "Consolidated Commercial International Inc",
+      "target_name": "Consolidated Commercial International",
+      "s1_addr": "4334 Delray Street, Roanoke City, VA",
+      "target_addr": "04334 DELRAY STREET, ROANOKE, VA",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-976539516",
+      "target_id": "S2-674927611",
+      "s1_name": "Appleton Physical Therapy Center",
+      "target_name": "App1eton Physical Therapy Certrner",
+      "s1_addr": "23 Rooney Avenue, Appleton, MN",
+      "target_addr": "23-27 ROONEY AVE, APPLETON, MN",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-834780899",
+      "target_id": "S2-630095365",
+      "s1_name": "All Exports Private Limited",
+      "target_name": "-- ALL EXPORTS LIMITED PRIVATE",
+      "s1_addr": "A-606, Money Plant, Nr. Bsnl Office, Dascroi, Ahmedabad, Gujarat",
+      "target_addr": "A-#606, DASCROI, AHMEDABAD, Gujarat",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-499427257",
+      "target_id": "S2-357606825",
+      "s1_name": "Spellbound Traders Private Limited",
+      "target_name": "spellboundtraders.com",
+      "s1_addr": "Meerut, Uttar Pradesh, 120 Kalindi Colony, Baghpat Road, Meerut",
+      "target_addr": "H.NO 00120 KALINDI COLONY, BAGHPAT ROAD, MEERUT, Uttar Pradesh",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-424700072",
+      "target_id": "S2-376843667",
+      "s1_name": "Sinclair's Bakery",
+      "target_name": "SINCLAIR'S SERVICES",
+      "s1_addr": "222 Moss Hill Drive, Bountiful, UT",
+      "target_addr": "22 MOSS HILL DR, BOUNTIFUL, UT",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-272043712",
+      "target_id": "S2-697706543",
+      "s1_name": "Smart Seven Services Private Limited",
+      "target_name": "\u0938\u094d\u092e\u093e\u0930\u094d\u091f \u0938\u0947\u0935\u0928 \u0938\u0930\u094d\u0935\u093f\u0938\u0947\u091c \u092a\u094d\u0930\u093e\u0907\u0935\u0947\u091f \u0932\u093f\u092e\u093f\u091f\u0947\u0921",
+      "s1_addr": "117, 11H Floor, Plot - 225 Jolly Maker Chamber, Nariman Point, Mumbai, Mumbai City, Maharashtra",
+      "target_addr": "117, 11H FLOOR, PLOT - 225 JOLLY MAKER CHAMBER, NARIMAN POINT, MUMBAI, FORT, \u092e\u0939\u093e\u0930\u093e\u0937\u094d\u091f\u094d\u0930",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-329779754",
+      "target_id": "S2-238799026",
+      "s1_name": "Sterling Clinic",
+      "target_name": "STERLING CLINIC LP",
+      "s1_addr": "6827 Middlefield Terrace, Fort Washington, MD",
+      "target_addr": "6827 MIDDLEFIELD TER, FORT WASHINGTON, MD",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-211551592",
+      "target_id": "S2-862699156",
+      "s1_name": "Smart Wellness Concepts",
+      "target_name": "Smart Wellness C\u00f3ncepts",
+      "s1_addr": "1528 Meadowlane Drive, Lenoir, NC",
+      "target_addr": "1528 MEADOWLANE DRIVE, LENOIR, NC",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-619915203",
+      "target_id": "S2-443669411",
+      "s1_name": "Eta Consultants Corporation",
+      "target_name": "CENTER ETA CORPORATION",
+      "s1_addr": "A-106 Sigma 3 Greater Noida, G B Nagar, Gautam Buddha Nagar, Uttar Pradesh",
+      "target_addr": "A-106 SIGMA 3 GREATER NOIDA, G B NAGAR, GAUTAM BUDDHA NAGAR, Uttar Pradesh",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-474841998",
+      "target_id": "S2-343437256",
+      "s1_name": "Hunger Guild",
+      "target_name": "Hunger Guild Co",
+      "s1_addr": "3244 Boulder Creek Way, Antelope, CA",
+      "target_addr": "3244 BUOLDER CREEK WAY, CA, ANETLOPE",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-850124852",
+      "target_id": "S2-547699691",
+      "s1_name": "Shree Great Finance Pvt Ltd",
+      "target_name": "SHREE GREAT FINANCE (PVT)",
+      "s1_addr": "Mr1, 3Rd Floor, Jmd Empire Square, Mg Road Sector 28, Dlf Qe, Gurgaon, Haryana",
+      "target_addr": "",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-648172589",
+      "target_id": "S2-183262880",
+      "s1_name": "Stainbrook Platinum Bsp",
+      "target_name": "Stainbrook Platinum Bsp LLC",
+      "s1_addr": "1419 Cullen Avenue, Bucyrus, OH",
+      "target_addr": "01419 CULLEN AVE, BUCYRUS, OH",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-288785879",
+      "target_id": "S2-431378618",
+      "s1_name": "Balaji Bright Healthcare Private Limited",
+      "target_name": "\u092c\u093e\u0932\u093e\u091c\u0940 \u092c\u094d\u0930\u093e\u0907\u091f \u0939\u0947\u0932\u094d\u0925\u0915\u0947\u092f\u0930 \u092a\u094d\u0930\u093e\u0907\u0935\u0947\u091f \u0932\u093f\u092e\u093f\u091f\u0947\u0921",
+      "s1_addr": "Office No. 304, Gautam Buddha Nagar, Plot No.5, Sector 142, Uttar Pradesh, Noida",
+      "target_addr": "OFFICE NO. 304, PLOT NO.5, SECTOR 142, GHAZIABD, GAUTAM BUDDHA NAGAR, Uttar Pradesh",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-620488620",
+      "target_id": "S2-439295541",
+      "s1_name": "Nimbalkar Products Limited",
+      "target_name": "Nimbalkar Pcoduts Limited",
+      "s1_addr": "No 885/1123, Santhrupthi, 9Th Cross Teachers Layout, Bangalore North, Bangalore, Karnataka",
+      "target_addr": "",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-460192500",
+      "target_id": "S2-452408808",
+      "s1_name": "Ujjaita Tours Private Limited",
+      "target_name": "Ujjaita Tours Limited Services",
+      "s1_addr": "Gokul Chambers 34/1735-A3, Kannathodath Lane, Edapally, Ernakulam, Kerala",
+      "target_addr": "Keralam, GOKUL CHAMBERS 34/1735-A3, KANNATHODATH LANE, EDAPALLY, ERNAKULAM",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-73118936",
+      "target_id": "S2-930765014",
+      "s1_name": "Christ Chapel",
+      "target_name": "CHRIST CHAPEL",
+      "s1_addr": "NC, Cary, 113 Rushingwater Drive",
+      "target_addr": "113 RUSHINGWATER DR, CARY, NC",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-365599312",
+      "target_id": "S2-80588501",
+      "s1_name": "Youth Chiropractic LLC",
+      "target_name": "YOUTH CHIROPRACTIC",
+      "s1_addr": "Greene, 118 Chapman Drive, NC",
+      "target_addr": "00118 CHAPMAN DR, SNOW HILL, NC",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-7536043",
+      "target_id": "S2-113283717",
+      "s1_name": "Excellence Entertainment Private Limited",
+      "target_name": "Excellence \u00c9ntertainment-Private Limited",
+      "s1_addr": "C-707 Satellite Township Jeedimetla, Rangareddy, Hyderabad, Telangana",
+      "target_addr": "#764 C-707 SATELLITE TOWNSHIP JEEDIMETLA, RANGAREDDY, \u0c24\u0c46\u0c32\u0c02\u0c17\u0c3e\u0c23",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-443186973",
+      "target_id": "S2-704621330",
+      "s1_name": "4972 Lake Avenue Realty Co",
+      "target_name": "4972 Lake Avenue Redatyl Co",
+      "s1_addr": "225 Tipton Street, Unit B, Covington, TN",
+      "target_addr": "TIPTON STREET, COVINGTOON, TN",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S2",
+      "s1_id": "S1-240004842",
+      "target_id": "S2-38512363",
+      "s1_name": "Innovative Wellness Networks LLC",
+      "target_name": "LLC INNOVATIVE WELLNESS N\u00c9TWORKS",
+      "s1_addr": "401 Pleasant Street, OH, Kunkle",
+      "target_addr": "401 PLEASANT ST, KUNKLE, OH",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S3",
+      "s1_id": "S1-15402564",
+      "target_id": "S3-537921104",
+      "s1_name": "Leela Shipping Private Limited",
+      "target_name": "Mr Leela Shipping Private Ltd",
+      "s1_addr": "Shop No-112, Plot No-86, Thacker Tower, Sector-17, Thane, Maharashtra",
+      "target_addr": "MH, Thane, Plot 863 Shop No-112, Thane",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S3",
+      "s1_id": "S1-443453433",
+      "target_id": "S3-906857814",
+      "s1_name": "Gadaon",
+      "target_name": "Gadano",
+      "s1_addr": "11585 Sonora Road, Phelan, CA",
+      "target_addr": "11585 Sonora Rd, California, Phelan",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S3",
+      "s1_id": "S1-798486816",
+      "target_id": "S3-231032019",
+      "s1_name": "Midyne LLC",
+      "target_name": "Midyne  LLC",
+      "s1_addr": "35W 345 Catalpa Avenue, Saint Charles, IL",
+      "target_addr": "35W 345 Catalpa Avenue, PO Box 5667, ST Charles, Illinois",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S3",
+      "s1_id": "S1-853636300",
+      "target_id": "S3-919303457",
+      "s1_name": "Lakshmi Smart Industries Private Limited",
+      "target_name": "Jaxrizabelo",
+      "s1_addr": "S-3, Asha Corner, C-1 Bda Colony Kohefiza, Bhopal, Bhopal, Madhya Pradesh",
+      "target_addr": "S-4, Bhopal, MP",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S3",
+      "s1_id": "S1-386142599",
+      "target_id": "S3-732859817",
+      "s1_name": "Chandran Graphics Center",
+      "target_name": "Chandran Graphics Center Corporation",
+      "s1_addr": "# 138/F, Bank Officers Layout, Narayanagar 1St Stage, Doddakasandra, Bengaluru, Bangalore, Karnataka",
+      "target_addr": "# 138/F., Bank Officers Layout, Narayanagar 1St Stage, Doddakasandra, Ghaziabad, Bengaluru, KA",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S3",
+      "s1_id": "S1-320375513",
+      "target_id": "S3-495669718",
+      "s1_name": "Golden It Limited",
+      "target_name": "\u0917\u094b\u0932\u094d\u0921\u0928 \u0906\u0908\u091f\u0940 \u0932\u093f\u092e\u093f\u091f\u0947\u0921",
+      "s1_addr": "Flat No. 2005-2006, Shivalaya Tower, Thakur Complex 90Dp Road Near Asha Nagar, Kandivali East, Mumbai City, Maharashtra",
+      "target_addr": "Flat No. 2005-2006, Shivalaya Tower, Thakur Complex 90Dp Road Near Asha Nagar, Mumbai City, Kandivali East, MH",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S3",
+      "s1_id": "S1-338088920",
+      "target_id": "S3-80288169",
+      "s1_name": "Maa Food Private Limited",
+      "target_name": "PRIVATE MAA FOOD LIMITED",
+      "s1_addr": "25, Ram Vihar I.P. Extn-Ii, New Delhi, East Delhi, Delhi",
+      "target_addr": "##25, East, DL",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S3",
+      "s1_id": "S1-784396627",
+      "target_id": "S3-118209367",
+      "s1_name": "Capital Council Inc",
+      "target_name": "capital council inc - 1850107492",
+      "s1_addr": "3040 Sawyer, Mesa, AZ",
+      "target_addr": "3040 Sawyer, MESA, Arizona",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S3",
+      "s1_id": "S1-446695177",
+      "target_id": "S3-237220250",
+      "s1_name": "Bautista Vanguard Manufacturing",
+      "target_name": "Bautista Vanguard Manufacrfuring",
+      "s1_addr": "6813 Clear Springs Parkway, Garland, TX",
+      "target_addr": "681 Clear Springs Pkwy, Garland, Texas",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S3",
+      "s1_id": "S1-89379540",
+      "target_id": "S3-483526929",
+      "s1_name": "Red Food Private Limited",
+      "target_name": "\u0cb0\u0cc6\u0ca1\u0ccd \u0cab\u0cc1\u0ca1\u0ccd \u0caa\u0ccd\u0cb0\u0cc8\u0cb5\u0cc7\u0c9f\u0ccd \u0cb2\u0cbf\u0cae\u0cbf\u0c9f\u0cc6\u0ca1\u0ccd",
+      "s1_addr": "D No 1-1-93, F (33), Apartment No 704, The Mirage, Kadiyalli Ward, Shivalli Village, Udupi, Karnataka",
+      "target_addr": "#1-1-93, Udupi, KA",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S3",
+      "s1_id": "S1-163640053",
+      "target_id": "S3-444846397",
+      "s1_name": "Midwest Empire Group",
+      "target_name": "Empiremidwest.Com",
+      "s1_addr": "9004 Ardmore Road, Upper Marlboro, MD",
+      "target_addr": "Upper Marlboro, 9004 Ardmore Road, Maryland",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S3",
+      "s1_id": "S1-267424534",
+      "target_id": "S3-126059167",
+      "s1_name": "Dermatology Group",
+      "target_name": "Dermabotgilogy  Group",
+      "s1_addr": "1903 Lincoln Road, Unit 201, Washington, DC",
+      "target_addr": "#1903 Lincoln Road, # 201, Washington, District of Columbia",
+      "s1_country": "US",
+      "target_country": "US"
+    },
+    {
+      "type": "S1-S3",
+      "s1_id": "S1-265223828",
+      "target_id": "S3-504814451",
+      "s1_name": "Anmol Forex Private Limited",
+      "target_name": "Smt Anmol Private Limited (Services)",
+      "s1_addr": "14/1, Vakratunda Apt, Shinde Nagar, Haveli, Pune, Maharashtra",
+      "target_addr": "G-14/1, Vakratunda Apt, Shinde Nagar, Pune, Haveli, MH",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S3",
+      "s1_id": "S1-807948905",
+      "target_id": "S3-623763159",
+      "s1_name": "Dream Technology Private Limited",
+      "target_name": "Shri Dream-Technology Private Limited",
+      "s1_addr": "310 Western Kutcheryroad Meerut, Uttar Pradesh, Meerut, Uttar Pradesh",
+      "target_addr": "310 Western Kutcheryroad Meerut, Uttar Pradesh, Meerut, UP",
+      "s1_country": "India",
+      "target_country": "India"
+    },
+    {
+      "type": "S1-S3",
+      "s1_id": "S1-505595562",
+      "target_id": "S3-22498560",
+      "s1_name": "Cpr Techno Corp",
+      "target_name": "Cpr Corp Center",
+      "s1_addr": "P.No:23, 3Rd Street Seevaram, Perungudi, Chennai, Kancheepuram, Tamil Nadu",
+      "target_addr": "P.no:23, TN, 3Rd Street Seevaram, Perungudi, Kancheepuram, Chennai",
+      "s1_country": "India",
+      "target_country": "India"
+    }
+  ],
+  "dangerous_collisions": [
+    {
+      "type": "S1-S2 Collision",
+      "s1_name": "Maa Healthcare Private Limited",
+      "target_name": "Maa Healthcare Pr\u00edvate Limited",
+      "s1_addr": "Sn. 51/1, 51/3, P-34, 2 Flr, Frontside, Bhagu Nagar Soc, Surat City, Surat, Gujarat",
+      "target_addr": "#113 DOOR NO.XI/575, KANAMPURAMHOUSE, O.M.ROAD VATTAKATTUPADY, PERUMBAVOOR P.O., Kerala",
+      "country": "India",
+      "name_edit_sim": 0.9666666666666667,
+      "name_jaccard": 0.6,
+      "addr_jaccard": 0.037037037037037035
+    },
+    {
+      "type": "S1-S3 Collision",
+      "s1_name": "Southern Constructions Private Limited",
+      "target_name": "SOUTHERN FOUNDATION PRIVATE LIMITED",
+      "s1_addr": "Sbc 7, Thejaswini Building Technopark Campus, Thiruvananthapuram, Thiruvananthapuram, Trivandrum, Kerala",
+      "target_addr": "H.no 202- Door, No4aco-operative Colonykaramadai Road, Mettupalayam, Coimbatore, \u0ba4\u0bae\u0bbf\u0bb4\u0bcd\u0ba8\u0bbe\u0b9f\u0bc1",
+      "country": "India",
+      "name_edit_sim": 0.7894736842105263,
+      "name_jaccard": 0.6,
+      "addr_jaccard": 0.0
+    },
+    {
+      "type": "S1-S3 Collision",
+      "s1_name": "Patna Foundation Private Limited",
+      "target_name": "SOUTHERN FOUNDATION PRIVATE LIMITED",
+      "s1_addr": "12 Kidwaipuri New Capital Patna Bihar, Patna, Bihar",
+      "target_addr": "H.no 202- Door, No4aco-operative Colonykaramadai Road, Mettupalayam, Coimbatore, \u0ba4\u0bae\u0bbf\u0bb4\u0bcd\u0ba8\u0bbe\u0b9f\u0bc1",
+      "country": "India",
+      "name_edit_sim": 0.8,
+      "name_jaccard": 0.6,
+      "addr_jaccard": 0.0
+    }
+  ]
+}

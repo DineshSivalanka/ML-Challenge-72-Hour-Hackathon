@@ -1,0 +1,439 @@
+{
+  "total_s1": 10000,
+  "total_true_matches": 32784,
+  "total_candidate_pairs": 1999066,
+  "reduction_ratio": 99.980585,
+  "recall_overall": 89.086,
+  "recall_s2": 88.06,
+  "recall_s3": 90.055,
+  "avg_candidates": 199.91,
+  "median_candidates": 200.0,
+  "p25_candidates": 200.0,
+  "p75_candidates": 200.0,
+  "p95_candidates": 200.0,
+  "p99_candidates": 200.0,
+  "max_candidates": 200,
+  "singleton_avg_candidates": 200.0,
+  "singleton_median_candidates": 200.0,
+  "missed_examples": [
+    {
+      "s1_id": "S1-643642820",
+      "true_matches": [
+        "S3-230974218",
+        "S2-383014204",
+        "S3-185561972",
+        "S3-868760812"
+      ],
+      "recovered_matches": [
+        "S2-383014204"
+      ],
+      "missed_matches": [
+        "S3-230974218",
+        "S3-185561972",
+        "S3-868760812"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-752656078",
+      "true_matches": [
+        "S2-210496184",
+        "S3-824820400",
+        "S2-832744619",
+        "S2-692197167",
+        "S2-559176442",
+        "S2-898624797"
+      ],
+      "recovered_matches": [
+        "S2-210496184",
+        "S3-824820400",
+        "S2-832744619",
+        "S2-692197167",
+        "S2-898624797"
+      ],
+      "missed_matches": [
+        "S2-559176442"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-558214814",
+      "true_matches": [
+        "S3-646766807",
+        "S3-742395117",
+        "S2-592918207",
+        "S3-406981377"
+      ],
+      "recovered_matches": [
+        "S3-406981377",
+        "S2-592918207",
+        "S3-646766807"
+      ],
+      "missed_matches": [
+        "S3-742395117"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-738392582",
+      "true_matches": [
+        "S2-265820498",
+        "S3-52760769"
+      ],
+      "recovered_matches": [
+        "S2-265820498"
+      ],
+      "missed_matches": [
+        "S3-52760769"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-710771204",
+      "true_matches": [
+        "S2-127040983",
+        "S3-16091079",
+        "S3-266497289"
+      ],
+      "recovered_matches": [
+        "S2-127040983",
+        "S3-16091079"
+      ],
+      "missed_matches": [
+        "S3-266497289"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-628954935",
+      "true_matches": [
+        "S2-132752048",
+        "S3-249842301",
+        "S2-25808795",
+        "S2-361696331",
+        "S2-942218580"
+      ],
+      "recovered_matches": [
+        "S2-361696331",
+        "S2-25808795",
+        "S2-132752048",
+        "S2-942218580"
+      ],
+      "missed_matches": [
+        "S3-249842301"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-712883920",
+      "true_matches": [
+        "S2-23559240",
+        "S2-370911908",
+        "S3-157105181",
+        "S2-235488231"
+      ],
+      "recovered_matches": [
+        "S2-23559240",
+        "S2-370911908",
+        "S3-157105181"
+      ],
+      "missed_matches": [
+        "S2-235488231"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-727158555",
+      "true_matches": [
+        "S3-441575444",
+        "S3-898584471",
+        "S3-310503658",
+        "S2-828574836",
+        "S3-388956145",
+        "S2-409856626"
+      ],
+      "recovered_matches": [
+        "S2-409856626",
+        "S3-388956145"
+      ],
+      "missed_matches": [
+        "S3-441575444",
+        "S3-310503658",
+        "S2-828574836",
+        "S3-898584471"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-891743364",
+      "true_matches": [
+        "S3-481833522",
+        "S2-252165774",
+        "S3-93576330",
+        "S3-107542390"
+      ],
+      "recovered_matches": [
+        "S3-481833522",
+        "S2-252165774",
+        "S3-107542390"
+      ],
+      "missed_matches": [
+        "S3-93576330"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-775234560",
+      "true_matches": [
+        "S2-51713210",
+        "S2-571009945",
+        "S3-712105916"
+      ],
+      "recovered_matches": [
+        "S2-51713210",
+        "S3-712105916"
+      ],
+      "missed_matches": [
+        "S2-571009945"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-497418822",
+      "true_matches": [
+        "S2-351514367",
+        "S3-518113823",
+        "S3-662071082",
+        "S3-620351911"
+      ],
+      "recovered_matches": [
+        "S2-351514367",
+        "S3-518113823"
+      ],
+      "missed_matches": [
+        "S3-662071082",
+        "S3-620351911"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-303497112",
+      "true_matches": [
+        "S3-948004246",
+        "S2-561020492"
+      ],
+      "recovered_matches": [],
+      "missed_matches": [
+        "S3-948004246",
+        "S2-561020492"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-414038709",
+      "true_matches": [
+        "S2-150803177",
+        "S3-377157953",
+        "S3-760948486",
+        "S3-596169017"
+      ],
+      "recovered_matches": [
+        "S2-150803177",
+        "S3-377157953",
+        "S3-760948486"
+      ],
+      "missed_matches": [
+        "S3-596169017"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-64419765",
+      "true_matches": [
+        "S2-507589003",
+        "S2-295143949",
+        "S2-353016439",
+        "S3-363510929",
+        "S3-432860132"
+      ],
+      "recovered_matches": [
+        "S2-295143949",
+        "S3-432860132"
+      ],
+      "missed_matches": [
+        "S3-363510929",
+        "S2-507589003",
+        "S2-353016439"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-609900175",
+      "true_matches": [
+        "S3-658410242",
+        "S3-296579092",
+        "S2-405719681",
+        "S3-536216408",
+        "S3-291392195"
+      ],
+      "recovered_matches": [
+        "S2-405719681",
+        "S3-536216408",
+        "S3-291392195",
+        "S3-296579092"
+      ],
+      "missed_matches": [
+        "S3-658410242"
+      ],
+      "num_candidates": 200
+    }
+  ],
+  "recovered_examples": [
+    {
+      "s1_id": "S1-878785851",
+      "true_matches": [
+        "S2-78460667",
+        "S3-272041634",
+        "S3-214926086",
+        "S3-557158496",
+        "S3-13136366",
+        "S2-484608195"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-892312073",
+      "true_matches": [
+        "S3-59336219",
+        "S2-838783991",
+        "S2-111227129"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-475258888",
+      "true_matches": [
+        "S2-103603817",
+        "S3-44597774"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-156073603",
+      "true_matches": [
+        "S3-932761305",
+        "S2-164487603",
+        "S2-359409612",
+        "S2-306436718"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-782926636",
+      "true_matches": [
+        "S2-714951668",
+        "S3-310367977",
+        "S3-79572705",
+        "S3-334743092",
+        "S3-319267567",
+        "S2-593744294",
+        "S3-24346078"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-339888929",
+      "true_matches": [
+        "S2-800457236",
+        "S2-398105822"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-154318036",
+      "true_matches": [
+        "S3-543148310",
+        "S2-22969391"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-936064312",
+      "true_matches": [
+        "S2-276045853",
+        "S2-192898056",
+        "S2-763295068",
+        "S3-819455612"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-116111061",
+      "true_matches": [
+        "S3-224000716",
+        "S2-200315285",
+        "S2-867068145"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-521176189",
+      "true_matches": [
+        "S2-859120485",
+        "S2-745779616"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-158646067",
+      "true_matches": [
+        "S2-606830505",
+        "S3-523922687",
+        "S2-809524362",
+        "S3-763392679"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-637007683",
+      "true_matches": [
+        "S2-495083739",
+        "S3-537680828"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-96148112",
+      "true_matches": [
+        "S2-189880360",
+        "S2-675054113"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-409161536",
+      "true_matches": [
+        "S2-76667626",
+        "S3-534346954",
+        "S3-969436183"
+      ],
+      "num_candidates": 200
+    },
+    {
+      "s1_id": "S1-917548284",
+      "true_matches": [
+        "S2-917463972",
+        "S3-509651626",
+        "S3-537651460"
+      ],
+      "num_candidates": 200
+    }
+  ],
+  "explosion_examples": [],
+  "benchmark_sample_size": 10000,
+  "s2_records_indexed": 514365,
+  "s3_records_indexed": 515292,
+  "candidate_budget_cap": 100,
+  "query_throughput_qps": 17.49,
+  "benchmark_mode": "REPRESENTATIVE BENCHMARK (1,000,000 distractor target space + 100% true target coverage)"
+}    

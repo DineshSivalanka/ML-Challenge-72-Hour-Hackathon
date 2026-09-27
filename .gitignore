@@ -1,0 +1,61 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook / IPython
+.ipynb_checkpoints
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project logs & temporary scratch files
+*.log
+scratch/
+
+# Large Datasets & Ingested Files
+# Un-comment the next line if you want to exclude large training/test TSV data from Git tracking:
+student_resource/dataset/train/*.tsv
+student_resource/dataset/test/*.tsv
+
+# Output Model Weights & Large Binary Artifacts
+output/*.pkl
+output/*.joblib
+output/*.bin
+output/*.tsv
